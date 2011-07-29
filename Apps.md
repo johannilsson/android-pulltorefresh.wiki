@@ -5,3 +5,4 @@ List of applications using the Android Pull to Refresh widget.
 * [Selloby](https://market.android.com/details?id=com.parcsis.aCeller)
 * [Boothr](https://market.android.com/details?id=com.darrenmowat.boothr)
 * StackWidget [Market](https://market.android.com/details?id=com.blork.sowidget)/[Github](https://github.com/blork/StackWidget)
+* Agit - Git client for Android [Market](https://market.android.com/details?id=com.madgag.agit)/[Github](https://github.com/rtyley/agit)
