@@ -7,4 +7,4 @@ List of applications using the Android Pull to Refresh widget.
 * StackWidget [Market](https://market.android.com/details?id=com.blork.sowidget)/[Github](https://github.com/blork/StackWidget)
 * Agit - Git client for Android [Market](https://market.android.com/details?id=com.madgag.agit)/[Github](https://github.com/rtyley/agit)
 * [scanmiles](https://market.android.com/details?id=mnf.scanmiles)
-*[Triquency Android App] (http://triquency.de)
+* [Triquency Campus Radio Android App](http://triquency.de)
