@@ -1,0 +1,1 @@
+Shopamani app
