@@ -10,3 +10,4 @@ List of applications using the Android Pull to Refresh widget.
 * [Triquency Campus Radio Android App](http://triquency.de)
 * [Shopamani] (https://market.android.com/details?id=com.shopamani.shpmn)
 * [Dailymirror] (https://market.android.com/details?id=com.nza.dailymirror)
+* [The Hindu News] (https://market.android.com/details?id=com.hashfold.android.news.thehindu)
