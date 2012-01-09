@@ -11,3 +11,4 @@ List of applications using the Android Pull to Refresh widget.
 * [Shopamani] (https://market.android.com/details?id=com.shopamani.shpmn)
 * [Dailymirror] (https://market.android.com/details?id=com.nza.dailymirror)
 * [The Hindu News] (https://market.android.com/details?id=com.hashfold.android.news.thehindu)
+* [Android UI Patterns] (https://market.android.com/details?id=com.groidify.uipatterns)
