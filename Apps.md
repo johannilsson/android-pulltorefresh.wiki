@@ -15,3 +15,4 @@ List of applications using the Android Pull to Refresh widget.
 * [Loeberute] (https://market.android.com/details?id=com.bangvester.app.loeberute.pro)
 * [WSN_Monitor](not put it online)
 * [Kahmeshku] (https://play.google.com/store/apps/details?id=net.zellbakalli)
+* [Nguyen Tuan Quyen] TuoiTre News (link updated later)
