@@ -1,5 +1,6 @@
 List of applications using the Android Pull to Refresh widget.
 
+* [爱抢购](https://play.google.com/store/apps/details?id=com.iqianggou.android)
 * [Pollenvarsling](https://market.android.com/details?id=no.hnilsen.pollenvarsling)
 * [Ride Metra](https://market.android.com/details?id=com.jerrellmardis.ridemetra)
 * [Selloby](https://market.android.com/details?id=com.parcsis.aCeller)
