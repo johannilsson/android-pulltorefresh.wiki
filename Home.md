@@ -6,4 +6,4 @@
 
 ## Alternative implementations
 
-* [Mono for Android](https://github.com/efontana/MonoDroid.PullToRefreshListView) by [Eric Fontana](https://github.com/efontana)
+* [Mono for Android](https://github.com/efontana/MonoDroid.PullToRefreshListView) by [Eric Fontana](https://github.com/efontana).
