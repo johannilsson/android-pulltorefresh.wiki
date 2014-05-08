@@ -20,4 +20,5 @@ List of applications using the Android Pull to Refresh widget.
 * [CLapp](https://market.android.com/details?id=com.trixiesoft.clapp)
 * [TechToday](Later)
 * [Trendin Android App](http://www.trendin.mobi)
+* [Bapul Android App](https://play.google.com/store/apps/details?id=com.incombine.app.bapul)
 
