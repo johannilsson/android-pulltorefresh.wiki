@@ -23,3 +23,4 @@ List of applications using the Android Pull to Refresh widget.
 * [Bapul Android App](https://play.google.com/store/apps/details?id=com.incombine.app.bapul)
 * [IN](http://in.itugo.com/?_ig=in100)
 * [WebPromotor](https://play.google.com/store/apps/details?id=com.fciencia.webpromotor)
+* [家校通]尚没上架
